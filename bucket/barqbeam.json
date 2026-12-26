@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
-    "description": "Free open-source Windows download manager in Rust with built-in media muxing (no FFmpeg/yt-dlp) and a browser extension.",
+    "version": "1.3.0",
+    "description": "Free open-source Windows download manager in Rust with built-in media muxing (no FFmpeg/yt-dlp), BitTorrent support, and a browser extension.",
     "homepage": "https://github.com/qendral/barqbeam-releases",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qendral/barqbeam-releases/releases/download/v1.2.1/BarqBeam_1.2.1_x64-setup.exe#/dl.7z",
-            "hash": "dbde48d1f922555422ef3939e1403d3e6968fef35c4ed298a486af5b474d808f"
+            "url": "https://github.com/qendral/barqbeam-releases/releases/download/v1.3.0/BarqBeam_1.3.0_x64-setup.exe#/dl.7z",
+            "hash": "2705a0fed3aebb508c7b213f2a986d6efb959a73b494af1f366ebc2df7a9c9a4"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse -ErrorAction SilentlyContinue",
